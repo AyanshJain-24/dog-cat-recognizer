@@ -1,0 +1,20 @@
+# Dataset & Archives (Too large for GitHub)
+PetImages/
+cats_and_dogs_filtered/
+*.zip
+
+# Temporary test images
+test.jpg
+testimg.png
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env/
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
